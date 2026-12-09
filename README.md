@@ -83,6 +83,7 @@
 
 ## 📬 Get In Touch
 
+- 📄 Resume: [resume.pdf](https://khushalsai28.github.io/khushalsai28/resume.pdf)
 - 🔗 GitHub: [@khushalsai28](https://github.com/khushalsai28)
 
 ---
